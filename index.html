@@ -31,6 +31,13 @@ header.top a:focus-visible{outline-color:#fff}
 .hero h1{font-size:clamp(34px,5vw,52px);font-weight:700}
 .hero .role{font-size:clamp(19px,2.2vw,23px);font-weight:600;margin-top:10px}
 .hero .sum{font-size:17px;line-height:1.65;margin:20px 0 0;max-width:60ch;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;background:#fff;color:#0b3a8c;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid #fff}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn:hover{opacity:.9}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.skills li{border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:15px}
 .portrait{width:clamp(180px,22vw,260px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:4px solid rgba(255,255,255,.9);background:#fff}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover}
 section{padding-block:clamp(28px,4vw,48px)}
@@ -62,6 +69,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
+      <a href="cv.pdf">CV</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -73,6 +81,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
       <h1>Md. Readion Islam Razon</h1>
       <div class="role">Founder &amp; CEO, Uexcel</div>
       <p class="sum">Razon leads Uexcel, a Bangladeshi training business that teaches data analysis and research skills to university students. He is completing an MS in Statistics at Hajee Mohammad Danesh Science and Technology University.</p>
+      <div class="cta"><a class="btn" href="cv.pdf">Download CV</a><a class="btn ghost" href="https://www.linkedin.com/in/razon">LinkedIn</a></div>
     </div>
     <div class="portrait"><img src="photo.jpg" alt="Portrait of Md. Readion Islam Razon" width="260" height="260"></div>
   </div>
@@ -82,7 +91,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
 
 <section id="about" class="col">
   <h2>About</h2>
-  <p>Razon founded Uexcel to help final-year undergraduate and Master's students at Bangladesh's public universities learn SPSS, Python, R and research writing. He runs the business himself, from course design and pricing to marketing, sales and teaching. Uexcel's Facebook community has grown to more than 40,000 followers.</p>
+  <p>Razon founded Uexcel to help final-year undergraduate and Master's students at Bangladesh's public universities learn SPSS, Python, R and research writing. He runs the business himself, from course design and pricing to marketing, sales and teaching. Uexcel has trained more than 1,700 learners for free through live classes, offers 13 courses, and has a Facebook community of more than 40,000 followers.</p>
   <p>His academic training is in statistics. He has published applied machine-learning research as lead author in <i>Experimental Astronomy</i> and in a Springer book chapter, and his MS thesis studies what drives customer complaints in mobile financial services.</p>
   <p>He holds a BSc (Hons) in Statistics from HSTU and is based in Tangail, Bangladesh.</p>
 </section>
@@ -95,10 +104,10 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
       <h3>Founder &amp; CEO</h3>
       <div class="org">Uexcel · Data-analysis and research-skills training</div>
       <ul>
-        <li>Designs and prices free and paid courses; paid courses run as live classes on Zoom and Google Meet.</li>
-        <li>Manages marketing and sales through the Uexcel Facebook page and YouTube channel.</li>
-        <li>Teaches SPSS, Python, R and research writing to university students.</li>
-        <li>Prepares the company's funding and startup-programme applications.</li>
+        <li>Trained more than 1,700 learners for free through live online classes.</li>
+        <li>Built a catalogue of 13 courses, from SPSS, R and Python to Excel, Power BI, SQL and research paper writing; paid courses run live on Zoom and Google Meet.</li>
+        <li>Grew the Uexcel Facebook community to more than 40,000 followers and runs it, with the YouTube channel, as the main sales channel.</li>
+        <li>Launched the company website in November 2026 and prepared sponsorship proposals for telecom partners.</li>
       </ul>
     </div>
   </div>
@@ -123,6 +132,25 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
   </div>
 </section>
 
+<section id="skills" class="col">
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li>Sales and customer communication</li><li>Digital marketing</li><li>Team and class leadership</li><li>Presentation and pitching</li><li>Excel and Power BI</li><li>SQL</li><li>SPSS, R and Python</li><li>Bangla and English</li>
+  </ul>
+</section>
+
+<section id="activities" class="col">
+  <h2>Extracurricular activities</h2>
+  <div class="item">
+    <div class="when">2024 – 2026</div>
+    <div><h3>Research Coordinator &amp; Joint Secretary</h3><div class="org">HSTU Research Society</div></div>
+  </div>
+  <div class="item">
+    <div class="when">2024</div>
+    <div><h3>Organizing Secretary</h3><div class="org">Skill Development Club of HSTU</div></div>
+  </div>
+</section>
+
 <section id="publications" class="col">
   <h2>Publications</h2>
   <div class="item">
@@ -136,18 +164,6 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
   <div class="item">
     <div class="when">2025</div>
     <div><h3>Interpretable machine learning for sustainable power generation</h3><div class="org">Co-author · <i>Journal of Science and Engineering Papers</i></div></div>
-  </div>
-</section>
-
-<section id="activities" class="col">
-  <h2>Extracurricular activities</h2>
-  <div class="item">
-    <div class="when">2024 – 2026</div>
-    <div><h3>Research Coordinator &amp; Joint Secretary</h3><div class="org">HSTU Research Society</div></div>
-  </div>
-  <div class="item">
-    <div class="when">2024</div>
-    <div><h3>Organizing Secretary</h3><div class="org">Skill Development Club of HSTU</div></div>
   </div>
 </section>
 
