@@ -37,7 +37,9 @@ header.top a:focus-visible{outline-color:#fff}
 .btn:hover{opacity:.9}
 .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.skills li{border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:15px}
+.skills li{border:1px solid var(--line);border-radius:6px;padding:5px 12px;font-size:15px}
+.item .skills{padding:0;margin:0}
+.item .skills li{margin:0}
 .portrait{width:clamp(180px,22vw,260px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:4px solid rgba(255,255,255,.9);background:#fff}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover}
 section{padding-block:clamp(28px,4vw,48px)}
@@ -68,7 +70,9 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
     <nav aria-label="Main">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#awards">Awards</a>
+      <a href="#projects">Projects</a>
       <a href="cv.pdf">CV</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -134,9 +138,51 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
 
 <section id="skills" class="col">
   <h2>Skills</h2>
-  <ul class="skills">
-    <li>Sales and customer communication</li><li>Digital marketing</li><li>Team and class leadership</li><li>Presentation and pitching</li><li>Excel and Power BI</li><li>SQL</li><li>SPSS, R and Python</li><li>Bangla and English</li>
-  </ul>
+  <div class="item">
+    <div class="when">Business</div>
+    <ul class="skills">
+      <li>Sales and customer relationship management</li><li>Digital marketing and community growth</li><li>Team leadership and event organising</li><li>Business case analysis and problem solving</li><li>Presentation and public speaking</li><li>Market and survey research</li><li>Data-driven decision making</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="when">Tools</div>
+    <ul class="skills">
+      <li>MS Excel (pivot tables, dashboards)</li><li>Power BI</li><li>PowerPoint</li><li>Google Workspace</li><li>SQL</li><li>SPSS</li><li>R</li><li>Python</li><li>KoboToolbox</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="when">Languages</div>
+    <ul class="skills">
+      <li>Bangla (native)</li><li>English (professional)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="awards" class="col">
+  <h2>Awards &amp; recognition</h2>
+  <div class="item"><div class="when">2024</div><div><h3>Top 10 nationally of 100+ teams</h3><div class="org">Data Innovators Challenge (AI Expert Career)</div></div></div>
+  <div class="item"><div class="when">&nbsp;</div><div><h3>Best Oral Presentation</h3><div class="org">1st International Student Conference &amp; Research Fair, University of Rajshahi</div></div></div>
+  <div class="item"><div class="when">&nbsp;</div><div><h3>Top Contributor for communication &amp; organisation</h3><div class="org">HSTU Biz Master case competition</div></div></div>
+  <div class="item"><div class="when">2025</div><div><h3>Rapporteur</h3><div class="org">Scholars' Summit 2025</div></div></div>
+</section>
+
+<section id="training" class="col">
+  <h2>Training &amp; certifications</h2>
+  <div class="item"><div class="when">2024</div><div><h3>CareerX: Career &amp; Leadership Programme</h3><div class="org">Bangladesh Youth Leadership Center (BYLC)</div></div></div>
+  <div class="item"><div class="when">2023</div><div><h3>Introduction to Data Analytics</h3><div class="org">IBM · Coursera</div></div></div>
+  <div class="item"><div class="when">2023</div><div><h3>Programming for Everybody · Python Data Structures</h3><div class="org">University of Michigan · Coursera</div></div></div>
+  <div class="item"><div class="when">2021</div><div><h3>Microsoft Excel · SPSS Data Analysis</h3><div class="org">NBICT LAB</div></div></div>
+</section>
+
+<section id="projects" class="col">
+  <h2>Projects</h2>
+  <div class="item"><div class="when">Business</div><div><h3>Beverage Sales Analysis</h3><p>Excel business-intelligence dashboard for supermarket beverage sales. <a href="https://github.com/Razon64/Beverage-Sales-Analysis">Code</a></p></div></div>
+  <div class="item"><div class="when">Business</div><div><h3>Film Industry Market Analysis</h3><p>Market-entry strategy from 1,000 influential films (1937–2016). <a href="https://github.com/Razon64/film-industry-market-analysis">Code</a></p></div></div>
+  <div class="item"><div class="when">Analytics</div><div><h3>Near-Earth Object Classification</h3><p>Deep learning for asteroid orbit-class classification (TabNet, GRU+Attention, CNN-LSTM+Attention, FT-Transformer, SMOTE). <a href="https://github.com/Razon64/-Near-Earth-Object-Classification">Code</a></p></div></div>
+  <div class="item"><div class="when">Analytics</div><div><h3>Diabetic Ensemble Predictor</h3><p>Diabetes risk assessment with stacking ensembles (TabNet, GRU, CatBoost) and SMOTE. <a href="https://github.com/Razon64/Diabetic-Ensemble-Predictor">Code</a></p></div></div>
+  <div class="item"><div class="when">Analytics</div><div><h3>Colorectal Cancer Survival Prediction</h3><p>Random Forest and SMOTE for patient survival outcomes. <a href="https://github.com/Razon64/Colorectal-Cancer-Survival-Prediction-ML">Code</a></p></div></div>
+  <div class="item"><div class="when">Analytics</div><div><h3>WDBC Diagnostic Prediction Pipeline</h3><p>Breast cancer classification with RF, XGBoost, ANN and CNN. <a href="https://github.com/Razon64/WDBC-Diagnostic-Prediction-Pipeline">Code</a></p></div></div>
+  <div class="item"><div class="when">Analytics</div><div><h3>Agro-Food CO₂ Emission Predictor</h3><p>Extra Trees, LightGBM and CatBoost with LIME interpretability. <a href="https://github.com/Razon64/Agro-Food-CO2-Emission-Predictor-A-Comparative-Machine-Learning-Study">Code</a></p></div></div>
 </section>
 
 <section id="activities" class="col">
