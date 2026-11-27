@@ -40,6 +40,13 @@ header.top a:focus-visible{outline-color:#fff}
 .skills li{border:1px solid var(--line);border-radius:6px;padding:5px 12px;font-size:15px}
 .item .skills{padding:0;margin:0}
 .item .skills li{margin:0}
+.tag{font-size:18px;font-weight:600;line-height:1.5;margin:18px 0 0;max-width:60ch;padding-left:14px;border-left:3px solid rgba(255,255,255,.75)}
+.hero .sum+.sum{margin-top:12px}
+.facts{margin:0 0 16px;padding-left:22px}
+.facts li{margin-bottom:6px}
+h3.sub{font-size:18px;font-weight:600;margin:28px 0 8px}
+.plain{margin:0;padding-left:20px;color:var(--soft);font-size:16px}
+.plain li{margin-bottom:8px}
 .portrait{width:clamp(180px,22vw,260px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:4px solid rgba(255,255,255,.9);background:#fff}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover}
 section{padding-block:clamp(28px,4vw,48px)}
@@ -70,9 +77,9 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
     <nav aria-label="Main">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#awards">Awards</a>
-      <a href="#projects">Projects</a>
       <a href="cv.pdf">CV</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -83,8 +90,10 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
   <div class="wrap">
     <div>
       <h1>Md. Readion Islam Razon</h1>
-      <div class="role">Founder &amp; CEO, Uexcel</div>
-      <p class="sum">Razon leads Uexcel, a Bangladeshi training business that teaches data analysis and research skills to university students. He is completing an MS in Statistics at Hajee Mohammad Danesh Science and Technology University.</p>
+      <div class="role">Founder &amp; CEO, Uexcel · Business Analytics · Leadership</div>
+      <p class="sum">Statistics graduate, entrepreneur and business operator with experience in building an education business, developing digital products, managing business operations and using data to solve practical problems.</p>
+      <p class="sum">As Founder &amp; CEO of Uexcel, I have built a learning platform serving university students across Bangladesh, developed a portfolio of 13 courses and grown a digital community of more than 40,000 followers.</p>
+      <p class="tag">An entrepreneurial business professional combining commercial thinking, analytical expertise, and hands-on leadership to drive growth and deliver results.</p>
       <div class="cta"><a class="btn" href="cv.pdf">Download CV</a><a class="btn ghost" href="https://www.linkedin.com/in/razon">LinkedIn</a></div>
     </div>
     <div class="portrait"><img src="photo.jpg" alt="Portrait of Md. Readion Islam Razon" width="260" height="260"></div>
@@ -95,9 +104,17 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
 
 <section id="about" class="col">
   <h2>About</h2>
-  <p>Razon founded Uexcel to help final-year undergraduate and Master's students at Bangladesh's public universities learn SPSS, Python, R and research writing. He runs the business himself, from course design and pricing to marketing, sales and teaching. Uexcel has trained more than 1,700 learners for free through live classes, offers 13 courses, and has a Facebook community of more than 40,000 followers.</p>
-  <p>His academic training is in statistics. He has published applied machine-learning research as lead author in <i>Experimental Astronomy</i> and in a Springer book chapter, and his MS thesis studies what drives customer complaints in mobile financial services.</p>
-  <p>He holds a BSc (Hons) in Statistics from HSTU and is based in Tangail, Bangladesh.</p>
+  <p>I am a Statistics graduate, entrepreneur and business-focused professional interested in management, commercial strategy and data-driven decision-making.</p>
+  <p>I founded Uexcel, a Bangladesh-based education business that helps university students develop data analysis and research skills. I manage its business development, course portfolio, pricing, digital marketing, customer engagement and online sales.</p>
+  <p>Uexcel has:</p>
+  <ul class="facts">
+    <li>Trained more than 1,700 learners through free live online classes</li>
+    <li>Developed a portfolio of 13 courses</li>
+    <li>Built a Facebook community of more than 40,000 followers</li>
+    <li>Established digital sales channels through its website, Facebook and YouTube</li>
+  </ul>
+  <p>My academic background in Statistics strengthens my ability to approach business problems analytically. I have also published applied machine-learning research as lead author and worked on projects involving business intelligence, market analysis and predictive analytics.</p>
+  <p>My professional focus lies at the intersection of business strategy, commercial growth, and data-driven decision-making. I combine entrepreneurial experience with analytical expertise and a hands-on approach to leadership, execution, and business performance.</p>
 </section>
 
 <section id="experience" class="col">
@@ -106,14 +123,49 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
     <div class="when">Present</div>
     <div>
       <h3>Founder &amp; CEO</h3>
-      <div class="org">Uexcel · Data-analysis and research-skills training</div>
+      <div class="org">Uexcel · Education &amp; training business</div>
       <ul>
-        <li>Trained more than 1,700 learners for free through live online classes.</li>
-        <li>Built a catalogue of 13 courses, from SPSS, R and Python to Excel, Power BI, SQL and research paper writing; paid courses run live on Zoom and Google Meet.</li>
-        <li>Grew the Uexcel Facebook community to more than 40,000 followers and runs it, with the YouTube channel, as the main sales channel.</li>
-        <li>Launched the company website in November 2026 and prepared sponsorship proposals for telecom partners.</li>
+        <li>Built a portfolio of 13 courses covering SPSS, R, Python, Excel, Power BI, SQL, and research writing.</li>
+        <li>Led business development, course planning, pricing, digital marketing, customer engagement, and online sales.</li>
+        <li>Launched the company website in November 2026 to strengthen its digital presence and support business growth.</li>
+        <li>Prepared sponsorship proposals for potential corporate partnerships, including telecommunications companies.</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section id="projects" class="col">
+  <h2>Featured projects</h2>
+  <div class="item"><div class="when">Business intelligence</div><div><h3>Beverage Sales Analysis</h3><p>Excel business-intelligence dashboard for supermarket beverage sales: sales trends, product performance and business recommendations. <a href="https://github.com/Razon64/Beverage-Sales-Analysis">View repository</a></p></div></div>
+  <div class="item"><div class="when">Market research</div><div><h3>Film Industry Market Analysis</h3><p>Market-entry strategy built from 1,000 influential films (1937–2016): market opportunity, trends and strategic implications. <a href="https://github.com/Razon64/film-industry-market-analysis">View repository</a></p></div></div>
+  <div class="item"><div class="when">Customer analytics</div><div><h3>Customer Complaint Analysis</h3><p>MS thesis on Bangladesh's mobile financial services: analyses app reviews to find which customer emotions drive complaints, switching and fraud reports, to inform service quality and complaint reduction.</p></div></div>
+  <div class="item"><div class="when">Advanced analytics</div><div><h3>Near-Earth Object Classification</h3><p>Deep learning for asteroid orbit-class classification (TabNet, GRU+Attention, CNN-LSTM+Attention, FT-Transformer, SMOTE). <a href="https://github.com/Razon64/-Near-Earth-Object-Classification">View repository</a></p></div></div>
+  <h3 class="sub">Additional analytics projects</h3>
+  <ul class="plain">
+    <li><a href="https://github.com/Razon64/Diabetic-Ensemble-Predictor">Diabetic Ensemble Predictor</a>: diabetes risk assessment with stacking ensembles and SMOTE.</li>
+    <li><a href="https://github.com/Razon64/Colorectal-Cancer-Survival-Prediction-ML">Colorectal Cancer Survival Prediction</a>: Random Forest and SMOTE for patient survival outcomes.</li>
+    <li><a href="https://github.com/Razon64/WDBC-Diagnostic-Prediction-Pipeline">WDBC Diagnostic Prediction Pipeline</a>: breast cancer classification with RF, XGBoost, ANN and CNN.</li>
+    <li><a href="https://github.com/Razon64/Agro-Food-CO2-Emission-Predictor-A-Comparative-Machine-Learning-Study">Agro-Food CO₂ Emission Predictor</a>: Extra Trees, LightGBM and CatBoost with LIME interpretability.</li>
+  </ul>
+</section>
+
+<section id="skills" class="col">
+  <h2>Skills</h2>
+  <div class="item">
+    <div class="when">Business &amp; management</div>
+    <ul class="skills"><li>Business development</li><li>Sales &amp; customer relationship management</li><li>Digital marketing</li><li>Business operations</li><li>Team leadership &amp; coordination</li><li>Project management</li><li>Market research</li><li>Business case analysis</li><li>Strategic problem solving</li></ul>
+  </div>
+  <div class="item">
+    <div class="when">Business analytics</div>
+    <ul class="skills"><li>Business intelligence</li><li>Sales &amp; performance analysis</li><li>Data-driven decision making</li><li>Dashboard development</li><li>Statistical analysis</li><li>Survey research</li></ul>
+  </div>
+  <div class="item">
+    <div class="when">Tools</div>
+    <ul class="skills"><li>Microsoft Excel</li><li>Power BI</li><li>PowerPoint</li><li>SQL</li><li>Python</li><li>R</li><li>SPSS</li><li>Google Workspace</li><li>KoboToolbox</li></ul>
+  </div>
+  <div class="item">
+    <div class="when">Languages</div>
+    <ul class="skills"><li>Bangla: native</li><li>English: professional (TOEFL iBT 100)</li></ul>
   </div>
 </section>
 
@@ -136,28 +188,6 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
   </div>
 </section>
 
-<section id="skills" class="col">
-  <h2>Skills</h2>
-  <div class="item">
-    <div class="when">Business</div>
-    <ul class="skills">
-      <li>Sales and customer relationship management</li><li>Digital marketing and community growth</li><li>Team leadership and event organising</li><li>Business case analysis and problem solving</li><li>Presentation and public speaking</li><li>Market and survey research</li><li>Data-driven decision making</li>
-    </ul>
-  </div>
-  <div class="item">
-    <div class="when">Tools</div>
-    <ul class="skills">
-      <li>MS Excel (pivot tables, dashboards)</li><li>Power BI</li><li>PowerPoint</li><li>Google Workspace</li><li>SQL</li><li>SPSS</li><li>R</li><li>Python</li><li>KoboToolbox</li>
-    </ul>
-  </div>
-  <div class="item">
-    <div class="when">Languages</div>
-    <ul class="skills">
-      <li>Bangla (native)</li><li>English (professional)</li>
-    </ul>
-  </div>
-</section>
-
 <section id="awards" class="col">
   <h2>Awards &amp; recognition</h2>
   <div class="item"><div class="when">2024</div><div><h3>Top 10 nationally of 100+ teams</h3><div class="org">Data Innovators Challenge (AI Expert Career)</div></div></div>
@@ -172,17 +202,6 @@ footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:
   <div class="item"><div class="when">2023</div><div><h3>Introduction to Data Analytics</h3><div class="org">IBM · Coursera</div></div></div>
   <div class="item"><div class="when">2023</div><div><h3>Programming for Everybody · Python Data Structures</h3><div class="org">University of Michigan · Coursera</div></div></div>
   <div class="item"><div class="when">2021</div><div><h3>Microsoft Excel · SPSS Data Analysis</h3><div class="org">NBICT LAB</div></div></div>
-</section>
-
-<section id="projects" class="col">
-  <h2>Projects</h2>
-  <div class="item"><div class="when">Business</div><div><h3>Beverage Sales Analysis</h3><p>Excel business-intelligence dashboard for supermarket beverage sales. <a href="https://github.com/Razon64/Beverage-Sales-Analysis">Code</a></p></div></div>
-  <div class="item"><div class="when">Business</div><div><h3>Film Industry Market Analysis</h3><p>Market-entry strategy from 1,000 influential films (1937–2016). <a href="https://github.com/Razon64/film-industry-market-analysis">Code</a></p></div></div>
-  <div class="item"><div class="when">Analytics</div><div><h3>Near-Earth Object Classification</h3><p>Deep learning for asteroid orbit-class classification (TabNet, GRU+Attention, CNN-LSTM+Attention, FT-Transformer, SMOTE). <a href="https://github.com/Razon64/-Near-Earth-Object-Classification">Code</a></p></div></div>
-  <div class="item"><div class="when">Analytics</div><div><h3>Diabetic Ensemble Predictor</h3><p>Diabetes risk assessment with stacking ensembles (TabNet, GRU, CatBoost) and SMOTE. <a href="https://github.com/Razon64/Diabetic-Ensemble-Predictor">Code</a></p></div></div>
-  <div class="item"><div class="when">Analytics</div><div><h3>Colorectal Cancer Survival Prediction</h3><p>Random Forest and SMOTE for patient survival outcomes. <a href="https://github.com/Razon64/Colorectal-Cancer-Survival-Prediction-ML">Code</a></p></div></div>
-  <div class="item"><div class="when">Analytics</div><div><h3>WDBC Diagnostic Prediction Pipeline</h3><p>Breast cancer classification with RF, XGBoost, ANN and CNN. <a href="https://github.com/Razon64/WDBC-Diagnostic-Prediction-Pipeline">Code</a></p></div></div>
-  <div class="item"><div class="when">Analytics</div><div><h3>Agro-Food CO₂ Emission Predictor</h3><p>Extra Trees, LightGBM and CatBoost with LIME interpretability. <a href="https://github.com/Razon64/Agro-Food-CO2-Emission-Predictor-A-Comparative-Machine-Learning-Study">Code</a></p></div></div>
 </section>
 
 <section id="activities" class="col">
